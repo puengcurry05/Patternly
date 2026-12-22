@@ -4,10 +4,12 @@
   <img src="docs/screenshot.png" alt="Patternly — spot the hidden rule" width="360">
 </p>
 
-A daily number-pattern puzzle: study a few examples, figure out the hidden
-rule, and predict what comes next. Three lives, no categories, no hints.
+A free daily number-pattern puzzle in the browser: study a few examples,
+figure out the hidden rule, and predict what comes next. Three lives, no
+categories, no hints — just logic.
 
-**[Play now →](https://puengcurry05.github.io/Patternly/)**
+**[Play now →](https://puengcurry05.github.io/Patternly/)**  
+Free to play in your browser. No install, no sign-up needed to start.
 
 ## Features
 
@@ -45,3 +47,11 @@ The app talks to hosted Supabase, so behavior is identical locally or deployed.
 - [docs/auth.md](docs/auth.md) — optional email/password login and how it interacts with guest play
 - [docs/security.md](docs/security.md) — security notes and known limitations
 - [docs/deploy.md](docs/deploy.md) — deployment notes
+
+---
+
+## 한국어 소개
+
+Patternly(패턴리)는 매일 새로운 숫자 패턴 퍼즐을 풀어 보는 무료 브라우저 게임입니다. 예시 몇 개에서 숨은 규칙을 찾아 다음 숫자를 맞히며, 목숨은 세 개. 카테고리나 힌트 없이 규칙만으로 풀어야 하고, 커뮤니티에서 직접 만든 퍼즐을 공유·다운로드할 수 있습니다.
+
+- 플레이: https://puengcurry05.github.io/Patternly/
